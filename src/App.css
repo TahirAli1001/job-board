@@ -1,0 +1,120 @@
+#topdiv{
+  background-color: lightblue;
+  padding: 1rem;
+}
+.buttonrow{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.job,.dark{
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 150px;
+}
+.dark{
+  background-color: #1E293B;
+  color: #F9FAFB;
+}
+.job{
+  background-color: red;
+  color:white;
+}
+#filtertype{
+  display:flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+}
+select[multiple] {
+  height: 2.5rem;
+  overflow-y: auto;
+}
+
+body {
+  font-family:'Times New Roman', Times, serif;
+}
+
+.Posting{
+  font-size: 2.5rem;
+  text-decoration: underline;
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+
+.title{
+  font-size: 2rem;
+  text-align: left;
+  margin-bottom: 0px;
+  padding-bottom: 0px;
+  font-weight: bold;
+}
+.titledate{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap:1rem;
+  margin-bottom: 0px;
+  padding-bottom: 0px;
+}
+.company{
+  font-size: 1.1rem;
+  margin-top: 0px;
+  padding-top: 0px;
+  font-style: italic;
+}
+.date{
+  font-size: 0.8rem;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+}
+.type,.maindescription{
+  font-size: 1rem;
+  margin-bottom: 5px;
+  margin-top: 0px;
+}
+.jdescription{
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.Buttons{
+  display: flex;
+  justify-content: center;
+  gap:1.5rem;
+  margin: 2rem 0;
+}
+.delete{
+  font-size: 1rem;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.delete{
+  background-color: green;
+  color: white;
+}
+.status{
+  background-color: skyblue; 
+  color: white;
+  font-size: 1rem;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.status.applied {
+  font-size: 1rem;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: gray;
+  color: white;
+}

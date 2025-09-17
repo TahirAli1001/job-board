@@ -1,0 +1,81 @@
+.home{
+  background-color: lightblue;
+  padding: 1rem;
+}
+.homebutton{
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 150px;
+  background-color: red;
+  color: white;
+}
+.jobtitle{
+  font-size: 1rem;
+  text-align: left;
+  margin-bottom: 0px;
+  padding-top: 5px;
+  padding-bottom: 0px;
+  font-weight: bold;
+}
+.inputtitle{
+  font-size: 1rem;
+  text-align: left;
+  padding-top: 0px;
+  margin-top: 4px;
+  padding-bottom: 2px;
+}
+.companytitle,.jobdate,.posting{
+  font-size: 1rem;
+  text-align: left;
+  margin-bottom: 0px;
+  padding-top: 5px;
+  padding-bottom: 0px;
+  font-weight: bold;
+}
+.companyinput,.closedate,.radio{
+  font-size: 1rem;
+  text-align: left;
+  padding-top: 0px;
+  margin-top: 4px;
+  padding-bottom: 2px;
+}
+.jobdescrip{
+  font-size: 1rem;
+  text-align: left;
+  margin-bottom: 0px;
+  padding-top: 5px;
+  padding-bottom: 0px;
+  font-weight: bold;  
+}
+.jobdescriptioninput{
+  font-size: 1rem;
+  text-align: left;
+  padding-top: 0px;
+  margin-top: 4px;
+  padding-bottom: 2px;
+}
+.buttons{
+  display: flex;
+  justify-content: center;
+  gap:1.5rem;
+  margin: 2rem, 0;
+}
+#reset,#submitbtn{
+  font-size: 1rem;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}#reset{
+  background-color: grey; 
+  color: white;
+}
+#submitbtn{
+  background-color: green;
+  color: white;
+}
+
+
